@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pousada Porto Paraíso | Guaiúba, Guarujá</title>
+<meta name="description" content="Pousada familiar no Guaiúba, Guarujá: piscina, café da manhã caseiro e suítes coloridas a 10 min a pé das praias do Tombo e do Guaiúba. Chalé privativo que aceita pets.">
+<meta name="theme-color" content="#173a45">
+<!-- Versão nova em teste: tirar o noindex quando o domínio apontar para cá -->
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Pousada Porto Paraíso | Guaiúba, Guarujá">
+<meta property="og:description" content="Pousada familiar com piscina e café da manhã caseiro, a 10 min a pé das praias do Tombo e do Guaiúba.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/piscina-2.webp">
+<link rel="icon" href="img/logo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "Pousada Porto Paraíso", "image": "img/piscina-2.webp", "telephone": "+55 11 99987-1375", "email": "pousadaportoparaiso@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Rua Manoel de Moura, 177", "addressLocality": "Guarujá", "addressRegion": "SP", "addressCountry": "BR"}, "checkinTime": "14:00", "checkoutTime": "12:00", "petsAllowed": "Somente no Chalé Guaiúba", "sameAs": ["https://www.instagram.com/pousadaportoparaiso"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+ --cream:#f6efdf;--paper:#fffaf0;--ink:#16323b;--mute:#5d6b6e;
+ --navy:#173a45;--sea:#1d4f6e;--aqua:#3cbfd9;--cobalt:#2452a6;
+ --terra:#df5f27;--terra2:#f2883c;--sun:#f6c638;--mata:#2c5a3a;--mata2:#4f8a56;--blush:#f7d9c4;
+ --ease:cubic-bezier(.2,.8,.2,1);--r:28px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.62 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.02;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(34px,7.4vw,66px)}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--terra)}
+h3{font-size:24px}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+.wrap{max-width:1220px;margin:0 auto;padding:0 20px}
+section{position:relative;padding:96px 0}
+.kick{display:inline-flex;align-items:center;gap:10px;font:800 12.5px/1 Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin-bottom:16px}
+.kick::before{content:"";width:28px;height:2px;background:currentColor}
+.lead{font-size:clamp(17px,2.2vw,20px);color:#3c4c50;max-width:56ch}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:800 15.5px/1 Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.97)}
+.b-terra{background:var(--terra);color:#fff;box-shadow:0 12px 28px rgba(223,95,39,.32)}
+.b-terra:hover{background:#c9501c}
+.b-wa{background:#1faa59;color:#fff;box-shadow:0 12px 28px rgba(31,170,89,.3)}
+.b-line{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.b-light{background:#fff;color:var(--ink)}
+.b-glass{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+
+/* abertura */
+#intro{position:fixed;inset:0;z-index:100;background:var(--cream);display:grid;place-items:center;overflow:hidden;transition:transform 1s var(--ease)}
+#intro.go{transform:translateY(-102%)}
+#intro.gone{display:none}
+#intro .scene{width:min(84vw,460px);aspect-ratio:1/1;position:relative}
+#intro svg{width:100%;height:100%;overflow:visible}
+#intro .isun{transform-origin:200px 200px;animation:sunup 1.6s .1s var(--ease) both}
+@keyframes sunup{from{transform:translateY(120px);opacity:0}to{transform:none;opacity:1}}
+#intro .iwave{stroke-dasharray:520;stroke-dashoffset:520;animation:draw 1.2s .35s var(--ease) forwards}
+#intro .iwave.b{animation-delay:.55s}
+@keyframes draw{to{stroke-dashoffset:0}}
+#intro .iboat{animation:sail 1.9s .3s var(--ease) both}
+@keyframes sail{from{transform:translateX(-260px)}to{transform:none}}
+#intro .ibob{animation:bob 2.6s ease-in-out infinite;transform-origin:200px 250px}
+@keyframes bob{50%{transform:translateY(-5px) rotate(-1.5deg)}}
+#intro .ititle{position:absolute;left:0;right:0;bottom:-18px;text-align:center;font:700 clamp(28px,7vw,40px)/1 Fraunces,serif;color:var(--navy)}
+#intro .ititle span{display:inline-block;opacity:0;transform:translateY(18px);animation:let .6s var(--ease) forwards}
+@keyframes let{to{opacity:1;transform:none}}
+#intro small{display:block;margin-top:10px;font:800 11px/1 Manrope;letter-spacing:.32em;text-transform:uppercase;color:var(--terra);opacity:0;animation:let .6s 1.5s forwards}
+#intro .skip{position:absolute;right:18px;bottom:18px;background:none;border:0;font:700 13px Manrope;color:var(--mute);cursor:pointer;padding:10px}
+
+/* aviso de teste */
+.demo{background:var(--ink);color:#e9e2d0;font-size:12.5px;text-align:center;padding:7px 12px}
+
+/* cabeçalho */
+.top{position:sticky;top:0;z-index:40;background:rgba(246,239,223,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .4s}
+.top.on{box-shadow:0 10px 30px rgba(22,50,59,.1)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:38px;height:44px;border-radius:6px}
+.brand b{font:700 20px/1 Fraunces,serif;display:block}
+.brand small{font-size:11.5px;color:var(--mute);letter-spacing:.06em}
+.top nav{display:none;gap:24px}
+.top nav a{text-decoration:none;font-weight:700;font-size:14.5px;position:relative;padding:6px 0}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.top nav a:hover::after{transform:scaleX(1)}
+.top .btn{min-height:44px;padding:0 18px;font-size:14px;display:none}
+.menu{width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer}
+.menu svg{width:22px;height:22px}
+@media(min-width:980px){.top nav{display:flex}.menu{display:none}.top .btn{display:inline-flex}}
+/* rota do barquinho (progresso) */
+.voyage{position:absolute;left:0;right:0;bottom:-1px;height:12px;pointer-events:none}
+.voyage::before{content:"";position:absolute;left:0;right:0;bottom:3px;border-bottom:2px dashed rgba(29,79,110,.25)}
+.voyage .trail{position:absolute;left:0;bottom:3px;height:2px;width:0;background:var(--terra)}
+.voyage svg{position:absolute;bottom:2px;left:0;width:26px;height:18px;transform:translateX(-50%)}
+/* menu móvel */
+.sheet{position:fixed;inset:0;z-index:60;background:var(--navy);color:#fff;padding:90px 28px 30px;display:flex;flex-direction:column;gap:6px;clip-path:circle(0 at calc(100% - 43px) 36px);transition:clip-path .6s var(--ease),visibility 0s .6s;visibility:hidden}
+.sheet.open{clip-path:circle(150% at calc(100% - 43px) 36px);visibility:visible;transition:clip-path .6s var(--ease),visibility 0s}
+.sheet a{font:700 34px/1.25 Fraunces,serif;text-decoration:none;opacity:0;transform:translateY(16px);transition:.5s var(--ease)}
+.sheet.open a{opacity:1;transform:none}
+.sheet a:nth-child(2){transition-delay:.05s}.sheet a:nth-child(3){transition-delay:.1s}.sheet a:nth-child(4){transition-delay:.15s}.sheet a:nth-child(5){transition-delay:.2s}.sheet a:nth-child(6){transition-delay:.25s}.sheet a:nth-child(7){transition-delay:.3s}
+.sheet .btn{margin-top:auto;font-family:Manrope}
+.sheet .x{position:absolute;right:20px;top:13px;background:rgba(255,255,255,.12)}
+
+/* hero */
+.hero{padding:34px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;gap:34px;align-items:center}
+.arch{position:relative;border-radius:999px 999px 26px 26px;overflow:hidden;background:var(--sea);box-shadow:0 0 0 8px var(--cobalt),0 0 0 16px var(--paper),0 34px 60px rgba(22,50,59,.25)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.hero .pic{position:relative;width:min(100%,520px);margin:30px auto 0;justify-self:center}
+.hero .arch{aspect-ratio:4/5;animation:rise 1.3s .2s var(--ease) both}
+.hero .arch img{animation:kb 16s var(--ease) both}
+@keyframes kb{from{transform:scale(1.22)}to{transform:scale(1.02)}}
+@keyframes rise{from{opacity:0;transform:translateY(60px) scale(.96)}to{opacity:1;transform:none}}
+.hsun{position:absolute;width:38%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,#ffe27a,var(--sun) 60%,#f0a92a);right:-9%;top:-7%;z-index:-1;animation:float 8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-16px)}}
+.stamp{position:absolute;left:-6%;bottom:8%;width:128px;height:128px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;box-shadow:0 16px 30px rgba(223,95,39,.35)}
+.stamp svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stamp b{font:700 15px/1.1 Fraunces,serif;text-align:center}
+.hero h1{font-size:clamp(50px,11.5vw,118px);font-weight:800;line-height:.92;color:var(--navy)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln i{display:inline-block;font-style:normal;transform:translateY(105%);animation:up 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2) i{animation-delay:.12s;font-style:italic;font-weight:500;color:var(--terra)}
+@keyframes up{to{transform:none}}
+.hero .lead{margin-top:22px;opacity:0;animation:fade 1s .55s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;animation:fade 1s .75s var(--ease) forwards}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;opacity:0;animation:fade 1s .95s var(--ease) forwards}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:999px;background:var(--paper);font-weight:700;font-size:13.5px;border:1px solid rgba(22,50,59,.1)}
+.chip svg{width:16px;height:16px;color:var(--terra)}
+@media(min-width:900px){.hero{padding:56px 0 90px}.hero .wrap{grid-template-columns:1.1fr .9fr;gap:60px}.hero .pic{margin:0}}
+
+/* revelar ao rolar */
+.rv{opacity:0;transform:translateY(46px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.l{transform:translateX(-56px)}.rv.r{transform:translateX(56px)}.rv.z{transform:scale(.9)}
+.rv.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s var(--ease)}
+.wipe.in{clip-path:inset(0 0 0 0)}
+.wipe img{transform:scale(1.2);transition:transform 1.8s var(--ease)}
+.wipe.in img{transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* faixa de ondas entre seções */
+.sea{height:70px;position:relative;overflow:hidden;margin-top:-1px}
+.sea svg{position:absolute;bottom:0;left:0;width:200%;height:100%}
+.sea .a{animation:drift 16s linear infinite}.sea .b{animation:drift 10s linear infinite reverse;opacity:.6}
+@keyframes drift{to{transform:translateX(-50%)}}
+
+/* quem vai viajar */
+.who{background:var(--navy);color:#fff;padding:80px 0;overflow:hidden}
+.who .kick{color:var(--sun)}
+.who h2 em{color:var(--sun)}
+.who .wrap{display:grid;gap:36px}
+.picker{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.picker button{width:58px;height:58px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background:transparent;font:700 22px/1 Fraunces,serif;color:#fff;cursor:pointer;transition:.3s var(--ease)}
+.picker button:hover{border-color:#fff;transform:translateY(-3px)}
+.picker button[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:var(--navy);transform:scale(1.08)}
+.pet{display:inline-flex;align-items:center;gap:12px;margin-top:20px;cursor:pointer;font-weight:700}
+.pet input{appearance:none;width:52px;height:30px;border-radius:999px;background:rgba(255,255,255,.2);position:relative;cursor:pointer;transition:.3s;margin:0}
+.pet input::after{content:"";position:absolute;top:4px;left:4px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.3s var(--ease)}
+.pet input:checked{background:var(--terra)}.pet input:checked::after{left:26px}
+.answer{background:var(--paper);color:var(--ink);border-radius:var(--r);overflow:hidden;display:grid;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.answer .ph{aspect-ratio:16/10;overflow:hidden}
+.answer .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.answer .bd{padding:22px 24px 26px}
+.answer small{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.answer h3{font-size:30px;margin:6px 0 8px}
+.answer p{color:var(--mute)}
+.answer .btn{margin-top:18px}
+.answer.swap .ph img{transform:scale(1.08)}
+.answer.swap .bd{animation:fade .6s var(--ease)}
+@media(min-width:900px){.who .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:70px}}
+
+/* um dia aqui */
+.day{background:var(--paper);padding:0}
+.day .stick{padding:90px 0}
+.day header{margin-bottom:34px}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 24px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.moment{flex:0 0 min(80vw,380px);scroll-snap-align:center;position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;color:#fff;background:var(--sea)}
+.moment img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.moment:hover img{transform:scale(1.06)}
+.moment::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,30,36,0) 35%,rgba(14,30,36,.88))}
+.moment div{position:absolute;left:0;right:0;bottom:0;padding:24px;z-index:1}
+.moment small{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--sun);color:var(--navy);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.moment h3{font-size:30px;margin:12px 0 6px}
+.moment p{font-size:15px;opacity:.92}
+.moment b.n{position:absolute;top:16px;right:20px;z-index:1;font:500 italic 64px/1 Fraunces,serif;opacity:.85}
+.hint{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px;font-weight:700;padding:0 20px}
+.hint svg{width:22px;height:22px;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}
+@media(min-width:980px){
+ .day.pin{height:calc(100vh + var(--travel,1200px))}
+ .day.pin .stick{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:70px 0 40px}
+ .day.pin .track{overflow:visible;padding-left:max(20px,calc((100vw - 1220px)/2 + 20px));will-change:transform}
+ .day.pin .moment{flex-basis:min(30vw,400px);aspect-ratio:3/4;max-height:62vh}
+ .day.pin .hint{display:none}
+}
+
+/* suítes */
+.suites .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 34px}
+.tab{display:flex;align-items:center;gap:10px;padding:10px 18px 10px 10px;border-radius:999px;border:2px solid rgba(22,50,59,.15);background:var(--paper);cursor:pointer;font-weight:800;font-size:15px;transition:.3s var(--ease)}
+.tab i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 2px rgba(0,0,0,.08)}
+.tab[aria-selected="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+.stage{display:grid;gap:34px;align-items:center}
+.stage .pics{position:relative;width:min(100%,500px);justify-self:center}
+.stage .arch{aspect-ratio:4/5;box-shadow:0 0 0 8px var(--c,var(--terra)),0 0 0 16px var(--paper),0 30px 60px rgba(22,50,59,.22);transition:box-shadow .6s}
+.stage .arch img{position:absolute;inset:0;opacity:0;transform:scale(1.08);transition:opacity .7s var(--ease),transform 1.2s var(--ease)}
+.stage .arch img.on{opacity:1;transform:none}
+.thumbs{display:flex;gap:10px;justify-content:center;margin-top:30px}
+.thumbs button{width:64px;height:64px;border-radius:16px;overflow:hidden;border:3px solid transparent;padding:0;cursor:pointer;background:none;transition:.3s}
+.thumbs button[aria-current="true"]{border-color:var(--ink);transform:translateY(-4px)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.sinfo .cap{font:800 13px/1 Manrope;letter-spacing:.16em;text-transform:uppercase;color:var(--c,var(--terra))}
+.sinfo h3{font-size:clamp(40px,6vw,60px);margin:10px 0 14px}
+.sinfo p{font-size:18px;color:#3c4c50}
+.beds{display:flex;gap:8px;margin:20px 0}
+.beds span{width:44px;height:44px;border-radius:12px;background:var(--paper);display:grid;place-items:center;border:1px solid rgba(22,50,59,.12);animation:pop .5s var(--ease) both}
+.beds span:nth-child(2){animation-delay:.07s}.beds span:nth-child(3){animation-delay:.14s}.beds span:nth-child(4){animation-delay:.21s}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.beds svg{width:24px;height:24px;color:var(--ink)}
+.ticks{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.ticks li{display:flex;gap:9px;align-items:center;font-weight:700;font-size:15px}
+.ticks svg{width:18px;height:18px;color:var(--mata2);flex:none}
+.swapin{animation:fade .7s var(--ease)}
+@media(min-width:900px){.stage{grid-template-columns:1fr 1fr;gap:80px}}
+.note{margin-top:22px;font-size:14px;color:var(--mute)}
+
+/* café */
+.cafe{background:var(--terra);color:#fff;overflow:hidden}
+.cafe .kick{color:var(--sun)}
+.cafe h2 em{color:var(--sun)}
+.cafe .wrap{display:grid;gap:40px;align-items:center}
+.plates{position:relative;height:min(115vw,560px)}
+.plate{position:absolute;border-radius:50%;overflow:hidden;border:10px solid #fff;box-shadow:0 26px 50px rgba(90,30,5,.35)}
+.plate img{width:100%;height:100%;object-fit:cover}
+.plate.p1{width:68%;aspect-ratio:1;left:0;top:0}
+.plate.p2{width:46%;aspect-ratio:1;right:0;top:26%}
+.plate.p3{width:40%;aspect-ratio:1;left:22%;bottom:0}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.tags span{padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:800;font-size:15px;border:1px solid rgba(255,255,255,.3)}
+.rv.in .tags span,.tags.in span{animation:pop .5s var(--ease) both}
+@media(min-width:900px){.cafe .wrap{grid-template-columns:1fr 1fr;gap:80px}}
+
+/* chalé */
+.chale{background:var(--mata);color:#fff;overflow:hidden}
+.chale .kick{color:var(--sun)}
+.chale h2 em{color:#ffd27a}
+.chale .wrap{display:grid;gap:44px}
+.cgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.cgrid figure{margin:0;border-radius:22px;overflow:hidden;position:relative}
+.cgrid img{width:100%;height:100%;object-fit:cover}
+.cgrid .g1{grid-column:span 6;aspect-ratio:16/9}
+.cgrid .g2{grid-column:span 3;aspect-ratio:1}
+.cgrid .g3{grid-column:span 3;aspect-ratio:1}
+.cgrid .g4{grid-column:span 6;aspect-ratio:21/9}
+.cgrid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(18,40,26,.7);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}
+.perks{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:28px 0}
+.perks div{display:flex;align-items:center;gap:12px;padding:14px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-weight:700}
+.perks svg{width:26px;height:26px;color:var(--sun);flex:none}
+.paw{position:absolute;width:30px;height:30px;color:rgba(255,255,255,.08)}
+@media(min-width:900px){.chale .wrap{grid-template-columns:.95fr 1.05fr;align-items:center;gap:70px}}
+
+/* galeria */
+.album{columns:2 170px;column-gap:12px;margin-top:36px}
+.album figure{margin:0 0 12px;break-inside:avoid;border-radius:20px;overflow:hidden;position:relative}
+.album button{display:block;width:100%;padding:0;border:0;background:var(--sea);cursor:zoom-in}
+.album img{width:100%;height:auto;transition:transform .8s var(--ease),filter .5s}
+.album figure:hover img{transform:scale(1.05)}
+.album figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 12px;color:#fff;font-size:13.5px;font-weight:700;background:linear-gradient(180deg,transparent,rgba(14,30,36,.8));transform:translateY(100%);transition:transform .5s var(--ease);pointer-events:none}
+.album figure:hover figcaption,.album figure:focus-within figcaption{transform:none}
+@media(min-width:900px){.album{columns:4}}
+@media(hover:none){.album figcaption{transform:none}}
+.vids{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.vids a{display:inline-flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:999px;background:var(--paper);text-decoration:none;font-weight:800;font-size:14.5px;border:1px solid rgba(22,50,59,.12);transition:.3s var(--ease)}
+.vids a:hover{transform:translateY(-3px);border-color:var(--terra)}
+.vids i{width:34px;height:34px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center}
+.vids svg{width:14px;height:14px}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1100px);width:100%}
+dialog::backdrop{background:rgba(10,22,27,.92)}
+dialog figure{margin:0}
+dialog img{width:100%;max-height:78vh;object-fit:contain;border-radius:16px}
+dialog figcaption{color:#fff;text-align:center;margin-top:12px;font-weight:700}
+.lbn{display:flex;justify-content:center;gap:12px;margin-top:14px}
+.lbn button{width:50px;height:50px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:24px;cursor:pointer}
+.lbn .cl{width:auto;padding:0 20px;font-size:15px;font-weight:800;border-radius:999px}
+
+/* avaliações */
+.revs{background:var(--blush)}
+.rbox{position:relative;max-width:900px;margin:30px auto 0;text-align:center}
+.qmark{font:800 160px/0.6 Fraunces,serif;color:var(--terra);opacity:.25;height:70px}
+.rslide{display:none}
+.rslide.on{display:block;animation:fade .7s var(--ease)}
+.rslide blockquote{margin:0;font:500 clamp(22px,3.4vw,34px)/1.35 Fraunces,serif;color:var(--navy)}
+.stars{color:#f0a92a;font-size:22px;letter-spacing:4px;margin-bottom:16px}
+.rslide cite{display:block;margin-top:20px;font-style:normal;font-weight:800}
+.rslide cite small{display:block;font-weight:600;color:var(--mute)}
+.rdots{display:flex;justify-content:center;gap:10px;margin-top:30px}
+.rdots button{width:46px;height:6px;border-radius:3px;border:0;background:rgba(22,50,59,.15);cursor:pointer;position:relative;overflow:hidden;padding:0}
+.rdots button span{position:absolute;inset:0;background:var(--terra);transform:scaleX(0);transform-origin:left}
+.rdots button.on span{animation:bar 7s linear forwards}
+.rdots button.done span{transform:none}
+.rbox:hover .rdots button.on span{animation-play-state:paused}
+@keyframes bar{to{transform:none}}
+
+/* localização */
+.where .wrap{display:grid;gap:44px;align-items:center}
+.post{position:relative;padding:20px 0 0 22px}
+.post::before{content:"";position:absolute;left:30px;top:0;bottom:-10px;width:14px;background:linear-gradient(90deg,#7a4b2a,#a06a3f);border-radius:4px}
+.sign{position:relative;display:flex;align-items:center;gap:14px;margin:0 0 16px;padding:16px 46px 16px 20px;background:var(--c);color:#fff;border-radius:10px;width:fit-content;max-width:100%;clip-path:polygon(0 0,calc(100% - 28px) 0,100% 50%,calc(100% - 28px) 100%,0 100%);transform-origin:left center;transform:rotate(var(--t,0deg))}
+.sign.rv{transform:rotate(var(--t,0deg)) translateX(-40px)}
+.sign.rv.in{transform:rotate(var(--t,0deg));animation:swing 1.4s .5s var(--ease)}
+@keyframes swing{30%{transform:rotate(calc(var(--t,0deg) + 3deg))}60%{transform:rotate(calc(var(--t,0deg) - 2deg))}}
+.sign b{font:700 22px/1.1 Fraunces,serif;display:block}
+.sign small{font-size:13.5px;opacity:.9}
+.sign em{font-style:normal;font-weight:800;white-space:nowrap;background:rgba(0,0,0,.18);padding:6px 10px;border-radius:999px;font-size:13px}
+.addr{display:flex;gap:14px;align-items:flex-start;margin:24px 0}
+.addr svg{width:28px;height:28px;color:var(--terra);flex:none;margin-top:2px}
+.aerial{border-radius:var(--r);overflow:hidden;position:relative}
+.aerial img{width:100%}
+.aerial span{position:absolute;left:14px;bottom:14px;background:var(--paper);padding:8px 14px;border-radius:999px;font-weight:800;font-size:13px}
+@media(min-width:900px){.where .wrap{grid-template-columns:1fr 1fr;gap:70px}}
+.beaches{display:grid;gap:16px;margin-top:56px}
+.beach{background:var(--paper);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.beach .im{aspect-ratio:16/10;overflow:hidden}
+.beach img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.beach:hover img{transform:scale(1.06)}
+.beach div{padding:20px 22px 24px}
+.beach h3{font-size:24px;margin-bottom:6px}
+.beach p{color:var(--mute);font-size:15px}
+.beach a{display:inline-block;margin-top:12px;font-weight:800;color:var(--terra)}
+@media(min-width:760px){.beaches{grid-template-columns:repeat(3,1fr)}}
+
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:#dfe7e3;box-shadow:0 0 0 8px var(--cobalt),0 0 0 16px var(--paper),0 30px 60px rgba(22,50,59,.2);margin:16px}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media(min-width:900px){.map{aspect-ratio:1}}
+.vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.vcard{position:relative;display:block;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:var(--sea);color:#fff;text-decoration:none}
+.vcard img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.vcard:hover img{transform:scale(1.06)}
+.vcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,30,36,.05),rgba(14,30,36,.75))}
+.vcard i{position:absolute;z-index:1;left:50%;top:44%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--terra);display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transition:transform .4s var(--ease)}
+.vcard:hover i{transform:scale(1.12)}
+.vcard i svg{width:24px;height:24px;margin-left:3px}
+.vcard span{position:absolute;z-index:1;left:14px;right:14px;bottom:12px;font-weight:800;font-size:15px}
+@media(min-width:900px){.vgrid{grid-template-columns:repeat(4,1fr)}}
+#vd .frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+#vd.short{max-width:min(92vw,420px)}
+#vd.short .frame{aspect-ratio:9/16;max-height:80vh;margin:0 auto}
+#vd iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* cartão de embarque */
+.board{background:var(--navy);color:#fff;overflow:hidden}
+.board .kick{color:var(--sun)}.board h2 em{color:var(--sun)}
+.board .wrap{display:grid;gap:40px}
+.board .why{display:grid;gap:14px;margin-top:26px}
+.board .why div{display:flex;gap:14px;align-items:flex-start}
+.board .why svg{width:26px;height:26px;color:var(--sun);flex:none;margin-top:2px}
+.board .why b{display:block}
+.board .why p{opacity:.8;font-size:15px}
+.pass{background:var(--paper);color:var(--ink);border-radius:26px;position:relative;box-shadow:0 34px 70px rgba(0,0,0,.35)}
+.pass .ph{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px;background:var(--terra);color:#fff;border-radius:26px 26px 0 0}
+.pass .ph b{font:700 20px/1.1 Fraunces,serif}
+.pass .ph small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.pass .ph svg{width:46px;height:30px}
+.pass form{padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pass .full{grid-column:1/-1}
+.pass label{display:flex;flex-direction:column;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.pass input,.pass select,.pass textarea{font:600 16px Manrope,sans-serif;color:var(--ink);background:#fff;border:1.5px solid #ded4bf;border-radius:12px;padding:12px;min-height:48px;width:100%;letter-spacing:0;text-transform:none}
+.pass input:focus,.pass select:focus,.pass textarea:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 4px rgba(36,82,166,.15)}
+.perf{grid-column:1/-1;height:0;border-top:2px dashed #d8ccb3;margin:6px -24px;position:relative}
+.perf::before,.perf::after{content:"";position:absolute;top:-15px;width:28px;height:28px;border-radius:50%;background:var(--navy)}
+.perf::before{left:-14px}.perf::after{right:-14px}
+.err{grid-column:1/-1;color:#b33a12;font-weight:800;font-size:14px;min-height:0}
+.out{grid-column:1/-1;display:none;background:#f1ead9;border-radius:16px;padding:16px;font-size:14px;white-space:pre-wrap}
+.out.on{display:block;animation:fade .5s var(--ease)}
+.pass .btn{width:100%}
+#fLink{display:none;margin-top:4px}#fLink.on{display:inline-flex}
+@media(min-width:900px){.board .wrap{grid-template-columns:.9fr 1.1fr;align-items:center;gap:70px}}
+
+/* grupo */
+.group{background:var(--sun);padding:56px 0}
+.group .wrap{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.group h3{font-size:clamp(26px,4vw,38px)}
+.group p{max-width:52ch;margin-top:6px;font-weight:600}
+
+/* dúvidas */
+.faq .wrap{display:grid;gap:34px}
+.faq details{border-bottom:1.5px solid rgba(22,50,59,.15);padding:4px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font:700 20px/1.25 Fraunces,serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:34px;height:34px;flex:none;border-radius:50%;background:var(--paper);display:grid;place-items:center;transition:transform .4s var(--ease),background .3s}
+.faq summary i::before{content:"+";font:800 20px/1 Manrope}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--terra);color:#fff}
+.faq details p{padding:0 50px 20px 0;color:#3c4c50;animation:fade .5s var(--ease)}
+@media(min-width:900px){.faq .wrap{grid-template-columns:.8fr 1.2fr;gap:80px}}
+
+/* rodapé */
+footer{background:var(--ink);color:#d9e1dd;position:relative;padding:0 0 40px}
+.fsea{height:90px;position:relative;overflow:hidden;background:var(--cream)}
+.fsea svg.w{position:absolute;bottom:0;left:0;width:200%;height:100%}
+.fsea .a{animation:drift 18s linear infinite}.fsea .b{animation:drift 11s linear infinite reverse}
+.fsea .boat{position:absolute;bottom:34px;width:70px;animation:cross 26s linear infinite}
+@keyframes cross{from{left:-80px}to{left:100%}}
+.fsea .boat svg{width:100%;animation:bobb 2.4s ease-in-out infinite}
+@keyframes bobb{50%{transform:translateY(-4px) rotate(-3deg)}}
+footer .wrap{display:grid;gap:30px;padding-top:40px}
+footer h4{color:#fff;font:700 20px Fraunces,serif;margin:0 0 10px}
+footer a{color:#fff}
+footer p{font-size:15px;line-height:1.8}
+.copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:13px;opacity:.7}
+@media(min-width:900px){footer .wrap{grid-template-columns:1.4fr 1fr 1fr}}
+.fab{position:fixed;right:18px;bottom:18px;z-index:45;width:60px;height:60px;border-radius:50%;background:#1faa59;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px rgba(31,170,89,.45);transform:scale(0);transition:transform .5s var(--ease)}
+.fab.on{transform:scale(1)}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1faa59;animation:ping 2.4s infinite}
+@keyframes ping{to{transform:scale(1.6);opacity:0}}
+.fab svg{width:30px;height:30px}
+
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .rv,.wipe{opacity:1;transform:none;clip-path:none}
+ #intro{display:none}
+}
+</style>
+</head>
+<body>
+
+<div id="intro">
+  <div class="scene">
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <g class="isun"><circle cx="200" cy="200" r="78" fill="#f6c638"/></g>
+      <path d="M40 278 Q 95 238 150 262 T 250 250 Q 300 236 360 278" fill="#2c5a3a" opacity=".9"/>
+      <rect x="40" y="272" width="320" height="60" fill="#1d4f6e"/>
+      <g class="iboat"><g class="ibob">
+        <path d="M130 262 L270 262 L250 286 L152 286 Z" fill="#df5f27"/>
+        <path d="M150 262 L250 262" stroke="#9b3a12" stroke-width="3"/>
+        <path d="M262 262 L290 238" stroke="#16323b" stroke-width="3" stroke-linecap="round"/>
+      </g></g>
+      <path class="iwave" d="M40 300 Q 70 290 100 300 T 160 300 T 220 300 T 280 300 T 340 300 T 400 300" fill="none" stroke="#3cbfd9" stroke-width="4" stroke-linecap="round"/>
+      <path class="iwave b" d="M20 318 Q 50 308 80 318 T 140 318 T 200 318 T 260 318 T 320 318 T 380 318" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    </svg>
+    <div class="ititle" id="itTitle">Porto Paraíso<small>Guaiúba · Guarujá</small></div>
+  </div>
+  <button class="skip" type="button" id="skip">Pular</button>
+</div>
+
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.png" alt="Logo da Pousada Porto Paraíso" width="38" height="44"><span><b>Porto Paraíso</b><small>Guaiúba, Guarujá</small></span></a>
+    <nav aria-label="Seções">
+      <a href="#suites">Suítes</a><a href="#um-dia">Um dia aqui</a><a href="#chale">Chalé</a><a href="#fotos">Fotos</a><a href="#onde">Onde fica</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn b-terra" href="#reserva">Pré-reserva</a>
+    <button class="menu" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+  </div>
+  <div class="voyage" aria-hidden="true"><div class="trail" id="trail"></div><svg id="vboat" viewBox="0 0 26 18"><path d="M2 10h22l-4 6H6z" fill="#df5f27"/><path d="M21 10l4-5" stroke="#16323b" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="menu x" id="menuX" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="#suites">Suítes</a><a href="#um-dia">Um dia aqui</a><a href="#cafe">Café da manhã</a><a href="#chale">Chalé com pet</a><a href="#fotos">Fotos</a><a href="#onde">Onde fica</a><a href="#duvidas">Dúvidas</a>
+  <a class="btn b-terra" href="#reserva">Pedir pré-reserva</a>
+</div>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kick">Pousada de família no Guarujá</span>
+      <h1><span class="ln"><i>Porto</i></span><span class="ln"><i>Paraíso</i></span></h1>
+      <p class="lead">Paredes laranja, janelas azuis, piscina no meio da mata e um café da manhã caseiro. A 10 minutos a pé das praias do Tombo e do Guaiúba.</p>
+      <div class="ctas">
+        <a class="btn b-terra" href="#reserva">Pedir uma pré-reserva</a>
+        <a class="btn b-line" href="#quem">Qual suíte é a minha?</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11h13a3 3 0 0 1 0 6h-1M4 11v5a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4v-5M7 4c0 2 2 2 2 4M11 4c0 2 2 2 2 4"/></svg>Café incluso</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M2 14c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M8 12V5a2 2 0 0 1 4 0M16 12V5a2 2 0 0 0-4 0"/></svg>Piscina</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v-5l-2-5H7l-2 5zM5 17v2M19 17v2M5 12h14"/></svg>Estacionamento grátis</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg>Wi-Fi</span>
+      </div>
+    </div>
+    <div class="pic">
+      <div class="hsun" aria-hidden="true"></div>
+      <div class="arch"><img src="img/piscina-2.webp" alt="Piscina da pousada com guarda-sóis amarelos e o morro de Mata Atlântica ao fundo" width="1024" height="768" fetchpriority="high"></div>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 128 128"><defs><path id="circ" d="M64 64 m-48 0 a48 48 0 1 1 96 0 a48 48 0 1 1 -96 0"/></defs><text fill="#fff" font-family="Manrope" font-weight="800" font-size="10" letter-spacing="2.4"><textPath href="#circ">GUAIÚBA · GUARUJÁ · SÃO PAULO ·</textPath></text></svg>
+        <b>10 min<br>da praia</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sea" aria-hidden="true" style="background:var(--cream)"><svg viewBox="0 0 2400 70" preserveAspectRatio="none"><path class="b" d="M0 40 Q150 10 300 40 T600 40 T900 40 T1200 40 T1500 40 T1800 40 T2100 40 T2400 40 V70 H0Z" fill="#2452a6"/><path class="a" d="M0 46 Q150 22 300 46 T600 46 T900 46 T1200 46 T1500 46 T1800 46 T2100 46 T2400 46 V70 H0Z" fill="#173a45"/></svg></div>
+
+<section class="who" id="quem">
+  <div class="wrap">
+    <div class="rv l">
+      <span class="kick">Monte sua viagem</span>
+      <h2>Quantas pessoas <em>vão com você?</em></h2>
+      <p class="lead" style="color:#cfe0e4;margin-top:16px">Toque no número e a gente mostra onde vocês ficam melhor.</p>
+      <div class="picker" id="picker" role="group" aria-label="Número de pessoas">
+        <button type="button" data-n="1" aria-pressed="false">1</button><button type="button" data-n="2" aria-pressed="true">2</button><button type="button" data-n="3" aria-pressed="false">3</button><button type="button" data-n="4" aria-pressed="false">4</button><button type="button" data-n="5" aria-pressed="false">5</button><button type="button" data-n="6" aria-pressed="false">6</button>
+      </div>
+      <label class="pet"><input type="checkbox" id="pet"> Vamos levar o pet</label>
+    </div>
+    <div class="answer rv r" id="answer" aria-live="polite">
+      <div class="ph"><img id="ansImg" src="img/dupla-1.webp" alt="" loading="lazy"></div>
+      <div class="bd">
+        <small id="ansCap">Para 2 pessoas</small>
+        <h3 id="ansName">Suíte Dupla</h3>
+        <p id="ansTxt">Cama de casal, parede laranja e silêncio para dormir bem.</p>
+        <a class="btn b-terra" id="ansGo" href="#suites">Ver esta acomodação</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="day" id="um-dia">
+  <div class="stick">
+    <header class="wrap">
+      <span class="kick">Um dia aqui</span>
+      <h2>Do café à rede, <em>sem pressa</em></h2>
+    </header>
+    <div class="track" id="track">
+      <article class="moment"><img src="img/cafe-mesa.webp" alt="Mesa do café da manhã com pães, bolos e frutas" loading="lazy"><b class="n">1</b><div><small>Manhã</small><h3>Café caseiro</h3><p>Frutas, sucos, pães, bolos caseiros, doce de leite e frios, na área externa.</p></div></article>
+      <article class="moment"><img src="img/praia-guaiuba.webp" alt="Praia do Guaiúba vista do alto, com mar calmo e mata" loading="lazy"><b class="n">2</b><div><small>Praia</small><h3>Guaiúba ou Tombo</h3><p>10 minutos a pé ou 2 de carro. Mar calmo no Guaiúba, ondas no Tombo.</p></div></article>
+      <article class="moment"><img src="img/piscina.webp" alt="Piscina com espreguiçadeiras e guarda-sóis" loading="lazy"><b class="n">3</b><div><small>Tarde</small><h3>Piscina e sol</h3><p>Espreguiçadeiras, guarda-sóis e o morro verde em volta.</p></div></article>
+      <article class="moment"><img src="img/rede.webp" alt="Rede azul na varanda laranja" loading="lazy"><b class="n">4</b><div><small>Descanso</small><h3>Uma rede na varanda</h3><p>Redes e jardim para ler, cochilar ou não fazer nada.</p></div></article>
+      <article class="moment"><img src="img/piscina-tarde.webp" alt="Piscina no fim da tarde" loading="lazy"><b class="n">5</b><div><small>Fim de tarde</small><h3>A luz cai na mata</h3><p>O céu muda de cor atrás do morro, e a piscina fica calma.</p></div></article>
+      <article class="moment"><img src="img/noite.webp" alt="A pousada iluminada à noite" loading="lazy"><b class="n">6</b><div><small>Noite</small><h3>Silêncio de bairro</h3><p>Rua residencial e arborizada, longe do barulho do centro.</p></div></article>
+    </div>
+    <p class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Arraste para o lado</p>
+  </div>
+</section>
+
+<section class="suites" id="suites">
+  <div class="wrap">
+    <span class="kick rv">Suítes</span>
+    <h2 class="rv d1">Cada suíte <em>tem a sua cor</em></h2>
+    <p class="lead rv d2" style="margin-top:14px">Todas com banheiro privativo, ar-condicionado, frigobar e café da manhã incluso.</p>
+    <div class="tabs rv d3" role="tablist" aria-label="Escolha a suíte" id="tabs"></div>
+    <div class="stage" id="stage">
+      <div class="pics">
+        <div class="arch" id="sArch"></div>
+        <div class="thumbs" id="sThumbs"></div>
+      </div>
+      <div class="sinfo" id="sInfo" role="tabpanel"></div>
+    </div>
+  </div>
+</section>
+
+<section class="cafe" id="cafe">
+  <div class="wrap">
+    <div class="plates" aria-hidden="false">
+      <div class="plate p1 rv z"><img src="img/cafe-frutas.webp" alt="Frutas cortadas: melancia, uva e abacaxi" loading="lazy"></div>
+      <div class="plate p2 rv z d2" data-px=".08"><img src="img/cafe-frios.webp" alt="Bandejas com frios, bolos e pães" loading="lazy"></div>
+      <div class="plate p3 rv z d3" data-px="-.06"><img src="img/refeitorio.webp" alt="Mesas da área do café da manhã" loading="lazy"></div>
+    </div>
+    <div class="rv r">
+      <span class="kick">Café da manhã</span>
+      <h2>O café que vira <em>assunto nas avaliações</em></h2>
+      <p class="lead" style="color:#ffe9dc;margin-top:16px">Servido todo dia na área externa, com vista para o jardim, e incluso em todas as diárias das suítes.</p>
+      <div class="tags"><span>Frutas frescas</span><span>Sucos</span><span>Pães</span><span>Bolos caseiros</span><span>Doce de leite</span><span>Frios</span></div>
+      <a class="btn b-light" href="https://www.youtube.com/watch?v=tJBj1_ceg_w" data-yt="tJBj1_ceg_w" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Ver o vídeo do café</a>
+    </div>
+  </div>
+</section>
+
+<section class="chale" id="chale">
+  <div class="wrap">
+    <div>
+      <span class="kick rv">Chalé Guaiúba</span>
+      <h2 class="rv d1">Uma casa só sua, <em>e o pet vem junto</em></h2>
+      <p class="lead rv d2" style="color:#d8e8da;margin-top:16px">Hospedagem privativa a menos de 1 km da Praia do Guaiúba, separada da pousada. Tem 2 quartos, sala, cozinha completa, banheiro, jardim, churrasqueira e uma piscina grande só para o seu grupo.</p>
+      <div class="perks">
+        <div class="rv d1"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5.5" cy="10" r="2.2"/><circle cx="9.5" cy="5.5" r="2.2"/><circle cx="14.5" cy="5.5" r="2.2"/><circle cx="18.5" cy="10" r="2.2"/><path d="M12 11c-3 0-6 4.5-6 7 0 1.6 1.3 2.5 3 2.2 1.2-.2 2-.7 3-.7s1.8.5 3 .7c1.7.3 3-.6 3-2.2 0-2.5-3-7-6-7z"/></svg>Aceita pets</div>
+        <div class="rv d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg>Até 6 pessoas</div>
+        <div class="rv d3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0M8 14V5a2 2 0 0 1 4 0M16 14V5a2 2 0 0 0-4 0"/></svg>Piscina privativa</div>
+        <div class="rv d4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h16a8 8 0 0 1-16 0zM8 18l-2 4M16 18l2 4M9 3c0 1.5 1 1.5 1 3M14 3c0 1.5 1 1.5 1 3"/></svg>Churrasqueira</div>
+      </div>
+      <div class="ctas" style="opacity:1;animation:none">
+        <a class="btn b-light" href="#reserva" data-room="Chalé Guaiúba">Consultar o chalé</a>
+        <a class="btn b-glass" href="https://www.youtube.com/watch?v=xo9xuPq0aY0" data-yt="xo9xuPq0aY0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Tour em vídeo</a>
+      </div>
+    </div>
+    <div class="cgrid">
+      <figure class="g1 wipe"><img src="img/chale-piscina.webp" alt="Piscina privativa do Chalé Guaiúba" loading="lazy"><figcaption>Piscina só sua</figcaption></figure>
+      <figure class="g2 wipe d1"><img src="img/chale-churrasqueira.webp" alt="Churrasqueira e mesa do chalé" loading="lazy"><figcaption>Churrasqueira</figcaption></figure>
+      <figure class="g3 wipe d2"><img src="img/chale-cozinha.webp" alt="Cozinha completa do chalé" loading="lazy"><figcaption>Cozinha completa</figcaption></figure>
+      <figure class="g4 wipe d3"><img src="img/chale-jardim.webp" alt="Jardim do chalé com o morro ao fundo" loading="lazy"><figcaption>Jardim para o pet</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="fotos">
+  <div class="wrap">
+    <span class="kick rv">Fotos</span>
+    <h2 class="rv d1">Um passeio <em>pela pousada</em></h2>
+    <div class="album" id="album"></div>
+    <h3 class="rv" style="margin-top:56px">Em vídeo</h3>
+    <div class="vgrid">
+      <a class="vcard rv d0" href="https://www.youtube.com/watch?v=-2tlM79fajY" data-yt="-2tlM79fajY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-2tlM79fajY/hqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span>A pousada em vídeo</span></a>
+      <a class="vcard rv d1" href="https://www.youtube.com/watch?v=ZDRKFOJe2Ek" data-yt="ZDRKFOJe2Ek" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ZDRKFOJe2Ek/hqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span>Mais um passeio</span></a>
+      <a class="vcard rv d2" href="https://www.youtube.com/watch?v=iE1CElCCfkM" data-yt="iE1CElCCfkM" data-v="short" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/iE1CElCCfkM/hqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span>Praia do Guaiúba</span></a>
+      <a class="vcard rv d3" href="https://www.youtube.com/watch?v=xG1NjoYJxbQ" data-yt="xG1NjoYJxbQ" data-v="short" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/xG1NjoYJxbQ/hqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span>Vídeo curto</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="revs" id="avaliacoes">
+  <div class="wrap">
+    <div style="text-align:center"><span class="kick">Avaliações no Google</span><h2>Quem veio, <em>volta</em></h2></div>
+    <div class="rbox" id="rbox">
+      <div class="qmark" aria-hidden="true">“</div>
+      <div id="rslides"></div>
+      <div class="rdots" id="rdots" role="tablist" aria-label="Avaliações"></div>
+    </div>
+  </div>
+</section>
+
+<section class="where" id="onde">
+  <div class="wrap">
+    <div>
+      <span class="kick rv">Onde fica</span>
+      <h2 class="rv d1">Entre o mar <em>e a mata</em></h2>
+      <div class="addr rv d2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p><b>Rua Manoel de Moura, 177</b><br>Guaiúba, Guarujá (SP). Bairro residencial e arborizado, cercado por morros de Mata Atlântica.</p></div>
+      <div class="post">
+        <div class="sign rv" style="--c:var(--cobalt);--t:-2deg"><span><b>Praia do Guaiúba</b><small>Mar calmo, boa para crianças</small></span><em>10 min a pé</em></div>
+        <div class="sign rv d1" style="--c:var(--terra);--t:1.5deg"><span><b>Praia do Tombo</b><small>Ondas, surfe e Bandeira Azul</small></span><em>2 min de carro</em></div>
+        <div class="sign rv d2" style="--c:var(--mata2);--t:-1deg"><span><b>Praia das Astúrias</b><small>Barquinhos e frutos do mar</small></span><em>de carro</em></div>
+      </div>
+      <a class="btn b-terra rv" style="margin-top:26px" href="https://www.google.com/maps/search/?api=1&amp;query=Pousada+Porto+Para%C3%ADso+Rua+Manoel+de+Moura+177+Guaruj%C3%A1" target="_blank" rel="noopener">Abrir rota no Google Maps</a>
+    </div>
+    <div class="map wipe"><iframe title="Mapa: Pousada Porto Paraíso, Rua Manoel de Moura, 177, Guarujá" src="https://www.google.com/maps?q=Rua+Manoel+de+Moura,+177+-+Guai%C3%BAba,+Guaruj%C3%A1+-+SP&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  </div>
+  <div class="wrap">
+    <div class="beaches">
+      <article class="beach rv"><div class="im"><img src="img/praia-tombo.webp" alt="Praia do Tombo com calçadão de madeira" loading="lazy"></div><div><h3>Praia do Tombo</h3><p>A praia do surfe, com certificação Bandeira Azul, areia branca e quiosques.</p><a href="https://youtu.be/eIgZ2KBoT_M" data-yt="eIgZ2KBoT_M" target="_blank" rel="noopener">Ver vídeo da praia</a></div></article>
+      <article class="beach rv d1"><div class="im"><img src="img/praia-guaiuba.webp" alt="Praia do Guaiúba" loading="lazy"></div><div><h3>Praia do Guaiúba</h3><p>Mar calmo, cercado de mata: a preferida das famílias, com praça e sombra.</p><a href="https://youtube.com/shorts/iE1CElCCfkM" data-yt="iE1CElCCfkM" data-v="short" target="_blank" rel="noopener">Ver vídeo da praia</a></div></article>
+      <article class="beach rv d2"><div class="im"><img src="img/praia-asturias.webp" alt="Praia das Astúrias" loading="lazy"></div><div><h3>Praia das Astúrias</h3><p>Águas claras, barcos de pescadores, vista para a Ilha das Palmas e restaurantes de frutos do mar.</p><a href="https://youtu.be/OjYEKLw6CV4" data-yt="OjYEKLw6CV4" target="_blank" rel="noopener">Ver vídeo da praia</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="board" id="reserva">
+  <div class="wrap">
+    <div class="rv l">
+      <span class="kick">Pré-reserva</span>
+      <h2>Seu cartão de <em>embarque</em></h2>
+      <p class="lead" style="color:#cfe0e4;margin-top:16px">Preencha e a mensagem chega pronta no WhatsApp da pousada, que confirma a disponibilidade e o valor.</p>
+      <div class="why">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12V7l-8-4-8 4v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Direto com a pousada</b><p>Sem taxa de plataforma.</p></span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3.6-7.2L21 4v5h-5"/></svg><span><b>Atendimento pessoal</b><p>Resposta pelo WhatsApp.</p></span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span><b>Diárias menores fora de temporada</b><p>Durante a semana e com mais dias e antecedência, o desconto é maior.</p></span></div>
+      </div>
+    </div>
+    <div class="pass rv r">
+      <div class="ph"><span><small>Destino</small><b>Porto Paraíso · Guaiúba</b></span><svg viewBox="0 0 46 30" aria-hidden="true"><path d="M3 17h40l-7 10H10z" fill="#fff"/><path d="M38 17l6-9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+      <form id="form" novalidate>
+        <label class="full">Seu nome<input id="fNome" name="nome" autocomplete="name" required></label>
+        <label>Entrada<input id="fIn" name="checkin" type="date" required></label>
+        <label>Saída<input id="fOut" name="checkout" type="date" required></label>
+        <label>Adultos<select id="fAd" name="adultos"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+        <label>Crianças<select id="fCr" name="criancas"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+        <label class="full" id="agesBox" hidden>Idade das crianças<input id="fIdades" name="idades" placeholder="Ex.: 4 e 9 anos"></label>
+        <label class="full">Acomodação<select id="fQuarto" name="acomodacao" required><option value="">Escolha</option><option>Suíte Dupla</option><option>Suíte Tripla</option><option>Suíte Quádrupla</option><option>Chalé Guaiúba</option></select></label>
+        <label class="full">Observação (opcional)<textarea id="fObs" name="obs" rows="2"></textarea></label>
+        <div class="perf" aria-hidden="true"></div>
+        <p class="err" id="fErr" role="alert"></p>
+        <button class="btn b-terra full" type="submit">Montar mensagem para o WhatsApp</button>
+        <div class="out" id="fOutMsg"></div>
+        <a class="btn b-wa full" id="fLink" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg>Abrir no WhatsApp</a>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="group">
+  <div class="wrap">
+    <div><h3>Grupo da pousada no WhatsApp</h3><p>Promoções, datas livres em primeira mão e novidades do Guaiúba. Já são mais de 418 pessoas.</p></div>
+    <a class="btn" style="background:var(--ink);color:#fff" href="https://chat.whatsapp.com/FPJ4UcEzrKKLcHTZCMIW4B" target="_blank" rel="noopener">Entrar no grupo</a>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div><span class="kick rv">Dúvidas</span><h2 class="rv d1">Antes <em>de vir</em></h2><p class="lead rv d2" style="margin-top:14px">Não achou a resposta? Chame no <a href="https://wa.me/5511999871375" target="_blank" rel="noopener">WhatsApp (11) 99987-1375</a>.</p></div>
+    <div>
+      <details class="rv"><summary>Qual o horário de check-in e check-out?<i></i></summary><p>Check-in das 14h às 21h. Check-out até as 12h. Se precisar de outro horário, combine com a pousada antes.</p></details>
+      <details class="rv"><summary>O café da manhã está incluso?<i></i></summary><p>Sim, em todas as diárias das suítes: frutas, sucos, pães, bolos caseiros e frios, servido na área externa.</p></details>
+      <details class="rv"><summary>Tem estacionamento?<i></i></summary><p>Sim, gratuito. As vagas são limitadas, então avise na hora da reserva.</p></details>
+      <details class="rv"><summary>Aceitam animais de estimação?<i></i></summary><p>Na pousada, não. No Chalé Guaiúba, sim: seu pet é bem-vindo.</p></details>
+      <details class="rv"><summary>Quais as formas de pagamento?<i></i></summary><p>Cartão de crédito (Visa, Mastercard, Diners), débito e PIX. Para garantir a reserva, a pousada pede um sinal antecipado.</p></details>
+      <details class="rv"><summary>Tem Wi-Fi nos quartos?<i></i></summary><p>Sim, Wi-Fi gratuito em toda a pousada, inclusive nos quartos e na piscina.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="fsea" aria-hidden="true">
+    <div class="boat"><svg viewBox="0 0 70 40"><path d="M4 24h62l-10 13H14z" fill="#df5f27"/><path d="M12 24h46" stroke="#9b3a12" stroke-width="2"/><path d="M58 24l8-12" stroke="#16323b" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+    <svg class="w" viewBox="0 0 2400 90" preserveAspectRatio="none"><path class="b" d="M0 50 Q150 25 300 50 T600 50 T900 50 T1200 50 T1500 50 T1800 50 T2100 50 T2400 50 V90 H0Z" fill="#1d4f6e"/><path class="a" d="M0 60 Q150 38 300 60 T600 60 T900 60 T1200 60 T1500 60 T1800 60 T2100 60 T2400 60 V90 H0Z" fill="#16323b"/></svg>
+  </div>
+  <div class="wrap">
+    <div><a class="brand" href="#inicio" style="color:#fff"><img src="img/logo.png" alt="" width="38" height="44"><span><b>Pousada Porto Paraíso</b></span></a><p style="margin-top:14px">Sua casa de praia no Guarujá, com conforto, sossego e a melhor localização para você e sua família.</p></div>
+    <div><h4>Contato</h4><p><a href="https://wa.me/5511999871375" target="_blank" rel="noopener">WhatsApp (11) 99987-1375</a><br>pousadaportoparaiso@gmail.com<br><a href="https://www.instagram.com/pousadaportoparaiso" target="_blank" rel="noopener">Instagram @pousadaportoparaiso</a></p></div>
+    <div><h4>Endereço</h4><p>Rua Manoel de Moura, 177<br>Guaiúba, Guarujá (SP)</p></div>
+    <p class="copy">© Pousada Porto Paraíso · Guaiúba, Guarujá (SP)</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/5511999871375?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20verificar%20disponibilidade." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+
+<dialog id="vd" aria-label="Vídeo">
+  <div class="frame" id="vdFrame"></div>
+  <div class="lbn"><button type="button" class="cl" id="vdClose">Fechar</button></div>
+</dialog>
+
+<dialog id="lb" aria-label="Foto ampliada">
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <div class="lbn"><button type="button" id="lbPrev" aria-label="Foto anterior">‹</button><button type="button" class="cl" id="lbClose">Fechar</button><button type="button" id="lbNext" aria-label="Próxima foto">›</button></div>
+</dialog>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ico = {
+    casal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18V8M21 18v-5H3M3 13h18M6 13v-2a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v2"/></svg>',
+    solteiro:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 18V8M18 18v-5H6M9 13v-2h4v2"/></svg>',
+    ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg>'
+  };
+
+  /* abertura */
+  const intro = $('intro');
+  const title = $('itTitle');
+  const word = 'Porto Paraíso';
+  title.firstChild.textContent = '';
+  title.insertAdjacentHTML('afterbegin', [...word].map((c, i) => `<span style="animation-delay:${.7 + i * .045}s">${c === ' ' ? '&nbsp;' : c}</span>`).join(''));
+  const endIntro = () => { if (intro.classList.contains('go')) return; intro.classList.add('go'); setTimeout(() => intro.classList.add('gone'), 1000); };
+  if (reduce) intro.classList.add('gone'); else { setTimeout(endIntro, 2600); $('skip').addEventListener('click', endIntro); intro.addEventListener('click', endIntro); }
+
+  /* menu */
+  const sheet = $('sheet'), mb = $('menuBtn');
+  const setMenu = o => { sheet.classList.toggle('open', o); mb.setAttribute('aria-expanded', o); document.body.style.overflow = o ? 'hidden' : ''; if (o) $('menuX').focus(); };
+  mb.addEventListener('click', () => setMenu(true));
+  $('menuX').addEventListener('click', () => setMenu(false));
+  sheet.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) setMenu(false); });
+
+  /* revelar ao rolar */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+  const watch = root => root.querySelectorAll('.rv:not(.in),.wipe:not(.in)').forEach(el => io.observe(el));
+  watch(document);
+
+  /* suítes */
+  const suites = [
+    { id:'Suíte Dupla', c:'#df5f27', cap:'Até 2 pessoas', txt:'Para casais: cama de casal, parede laranja e silêncio para dormir bem.', beds:['casal'], feats:['Cama de casal','Ar-condicionado','TV','Frigobar','Banheiro privativo','Café incluso'],
+      pics:[['dupla-1.webp','Suíte Dupla com parede laranja e cama de casal'],['dupla-2.webp','Pia laranja do banheiro'],['dupla-3.webp','Bandeja de boas-vindas sobre a cama']] },
+    { id:'Suíte Tripla', c:'#2e9480', cap:'Até 3 pessoas', txt:'Para pequenas famílias ou amigos: cama de casal e uma de solteiro.', beds:['casal','solteiro'], feats:['Casal + solteiro','Ar-condicionado','Smart TV','Frigobar','Banheiro privativo','Café incluso'],
+      pics:[['tripla-1.webp','Suíte Tripla com parede verde-água e colcha listrada'],['tripla-2.webp','Sofá, TV e arara da Suíte Tripla'],['tripla-3.webp','Pia com pastilhas verdes']] },
+    { id:'Suíte Quádrupla', c:'#2452a6', cap:'Até 4 pessoas', txt:'Espaço para a família toda, com privacidade e conforto.', beds:['casal','solteiro','solteiro'], feats:['Casal + 2 solteiro','Ar-condicionado','Smart TV','Frigobar','Banheiro privativo','Café incluso'],
+      pics:[['quadrupla-1.webp','Suíte Quádrupla com cama de casal e camas de solteiro'],['quadrupla-2.webp','Camas de solteiro e prateleiras'],['quadrupla-3.webp','Banheiro branco com detalhes azuis']] }
+  ];
+  const tabs = $('tabs'), arch = $('sArch'), thumbs = $('sThumbs'), info = $('sInfo'), stage = $('stage');
+  tabs.innerHTML = suites.map((s, i) => `<button class="tab" role="tab" id="tab${i}" aria-controls="sInfo" aria-selected="${i === 0}" style="--c:${s.c}"><i></i>${esc(s.id)}</button>`).join('');
+  let cur = 0, pic = 0;
+  const showPic = p => {
+    pic = p;
+    arch.querySelectorAll('img').forEach((im, k) => im.classList.toggle('on', k === p));
+    thumbs.querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-current', k === p));
+  };
+  const showSuite = (i, focus) => {
+    cur = i; const s = suites[i];
+    stage.style.setProperty('--c', s.c);
+    tabs.querySelectorAll('.tab').forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1; });
+    info.setAttribute('aria-labelledby', 'tab' + i);
+    arch.innerHTML = s.pics.map(([f, a]) => `<img src="img/${f}" alt="${esc(a)}">`).join('');
+    thumbs.innerHTML = s.pics.map(([f, a], k) => `<button type="button" aria-label="Foto ${k + 1}: ${esc(a)}"><img src="img/${f}" alt="" loading="lazy"></button>`).join('');
+    thumbs.querySelectorAll('button').forEach((b, k) => b.addEventListener('click', () => showPic(k)));
+    requestAnimationFrame(() => showPic(0));
+    info.innerHTML = `<div class="swapin"><span class="cap">${esc(s.cap)}</span><h3>${esc(s.id)}</h3><p>${esc(s.txt)}</p>
+      <div class="beds" aria-label="Camas">${s.beds.map(b => `<span title="${b === 'casal' ? 'Cama de casal' : 'Cama de solteiro'}">${ico[b]}</span>`).join('')}</div>
+      <ul class="ticks">${s.feats.map(f => `<li>${ico.ok}${esc(f)}</li>`).join('')}</ul>
+      <a class="btn b-terra" href="#reserva" data-room="${esc(s.id)}">Consultar esta suíte</a></div>`;
+    if (focus) tabs.querySelectorAll('.tab')[i].focus();
+  };
+  tabs.addEventListener('click', e => { const t = e.target.closest('.tab'); if (t) showSuite([...tabs.children].indexOf(t)); });
+  tabs.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); showSuite((cur + d + suites.length) % suites.length, true); } });
+  showSuite(0);
+  let auto = setInterval(() => { if (!document.hidden && !reduce) showPic((pic + 1) % 3); }, 4200);
+  arch.addEventListener('pointerenter', () => clearInterval(auto));
+
+  /* quem vai viajar */
+  const answers = {
+    dupla:{ name:'Suíte Dupla', img:'dupla-1.webp', txt:'Cama de casal, parede laranja e silêncio para dormir bem.', tab:0 },
+    tripla:{ name:'Suíte Tripla', img:'tripla-1.webp', txt:'Cama de casal e uma de solteiro, para pequenas famílias ou amigos.', tab:1 },
+    quad:{ name:'Suíte Quádrupla', img:'quadrupla-1.webp', txt:'Cama de casal e duas de solteiro: a família toda junta.', tab:2 },
+    chale:{ name:'Chalé Guaiúba', img:'chale-piscina.webp', txt:'Casa privativa com 2 quartos, cozinha, churrasqueira e piscina só sua.', tab:-1 }
+  };
+  let people = 2;
+  const answer = $('answer');
+  const updateAnswer = () => {
+    const pet = $('pet').checked;
+    let k = people <= 2 ? 'dupla' : people === 3 ? 'tripla' : people === 4 ? 'quad' : 'chale';
+    if (pet) k = 'chale';
+    const a = answers[k];
+    let txt = a.txt;
+    if (pet && people <= 6) txt = 'Na pousada não entram animais, mas no Chalé Guaiúba o pet é bem-vindo. ' + a.txt;
+    else if (k === 'chale') txt = 'As suítes vão até 4 pessoas. Para ' + people + ', o chalé acomoda todo mundo. ' + a.txt;
+    answer.classList.remove('swap'); void answer.offsetWidth; answer.classList.add('swap');
+    $('ansImg').src = 'img/' + a.img; $('ansImg').alt = a.name;
+    $('ansCap').textContent = 'Para ' + people + (people === 1 ? ' pessoa' : ' pessoas') + (pet ? ' e um pet' : '');
+    $('ansName').textContent = a.name; $('ansTxt').textContent = txt;
+    const go = $('ansGo');
+    go.href = a.tab < 0 ? '#chale' : '#suites'; go.dataset.tab = a.tab; go.dataset.room = a.name;
+  };
+  $('picker').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; people = +b.dataset.n; $('picker').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateAnswer(); });
+  $('pet').addEventListener('change', updateAnswer);
+  $('ansGo').addEventListener('click', e => { const t = +e.currentTarget.dataset.tab; if (t >= 0) showSuite(t); });
+  updateAnswer();
+
+  /* galeria */
+  const photos = [
+    ['fachada.webp','Fachada, com o morro ao fundo'],
+    ['guarda-chuvas.webp','Guarda-chuvas coloridos na área comum'],
+    ['piscina.webp','Piscina com guarda-sóis'],
+    ['corredor.webp','Varanda dos quartos'],
+    ['janela-barcos.webp','Janela decorada com barquinhos'],
+    ['cascata.webp','Cascata da piscina'],
+    ['sala.webp','Sala de estar com janelas azuis'],
+    ['refeitorio.webp','Área do café da manhã'],
+    ['chinelos.webp','Chinelos na parede de tijolos'],
+    ['varanda.webp','Varanda envidraçada de frente para a mata'],
+    ['noite.webp','A pousada iluminada à noite'],
+    ['cafe-mesa.webp','Mesa do café da manhã'],
+    ['chale-sala.webp','Sala do Chalé Guaiúba'],
+    ['chale-quarto.webp','Quarto de casal do chalé'],
+    ['chale-quarto-2.webp','Quarto com duas camas no chalé'],
+    ['piscina-tarde.webp','Piscina no fim da tarde'],
+    ['aereo.webp','Vista aérea entre o Tombo e o Guaiúba']
+  ];
+  const album = $('album');
+  album.innerHTML = photos.map(([f, c], i) => `<figure class="rv z"><button type="button" data-i="${i}" aria-label="Ampliar: ${esc(c)}"><img src="img/${f}" alt="${esc(c)}" loading="lazy"></button><figcaption>${esc(c)}</figcaption></figure>`).join('');
+  watch(album);
+  const lb = $('lb'); let li = 0;
+  const openLb = i => { li = (i + photos.length) % photos.length; $('lbImg').src = 'img/' + photos[li][0]; $('lbImg').alt = photos[li][1]; $('lbCap').textContent = photos[li][1]; if (!lb.open) lb.showModal(); };
+  album.addEventListener('click', e => { const b = e.target.closest('button'); if (b) openLb(+b.dataset.i); });
+  $('lbPrev').addEventListener('click', () => openLb(li - 1));
+  $('lbNext').addEventListener('click', () => openLb(li + 1));
+  $('lbClose').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') openLb(li - 1); if (e.key === 'ArrowRight') openLb(li + 1); });
+
+  /* avaliações */
+  const revs = [
+    ['Nossa estadia na Pousada Porto Paraíso foi simplesmente impecável! Desde o primeiro momento, fomos recebidos com um carinho e atenção que fizeram toda a diferença. O anfitrião Rogério é daquelas pessoas que transformam a viagem.','Daiane Pimentel'],
+    ['Amo essa pousada! Tem tudo o que precisamos, nos sentimos em casa, totalmente à vontade. É a quarta vez que me hospedo lá! Se vou pro Guarujá, é lá que fico. E a praia do Guaiúba é deliciosa.','Fernanda Florencio'],
+    ['A pousada é um achado! Perto das praias do tombo e guaiuba, fica num local sossegado, com muita vegetação em volta. O Rogério foi muito solícito e nos recebeu muito bem. O café da manhã é bom, e os quartos são extremamente aconchegantes.','Marcos Lima e Silva'],
+    ['O Rogério, dono da pousada é super atencioso. O café da manhã é fantástico! Local tranquilo e aconchegante. Ideal pra ir com a família. Quarto confortável. Serviços excelentes. Custo benefício maravilhoso!','Miriam Gomes Da Silva Farias'],
+    ['Passei um final de semana maravilhoso na Pousada Porto Paraíso. O lugar é simples, mas extremamente aconchegante e tranquilo. Desde o primeiro contato, o Ricardo, dono da pousada, se mostrou muito gentil e atencioso.','Rebeka Freitas']
+  ];
+  $('rslides').innerHTML = revs.map(([t, n], i) => `<div class="rslide" id="rv${i}" role="tabpanel"><div class="stars" aria-label="5 estrelas">★★★★★</div><blockquote>${esc(t)}</blockquote><cite>${esc(n)}<small>Avaliação no Google</small></cite></div>`).join('');
+  $('rdots').innerHTML = revs.map((r, i) => `<button type="button" role="tab" aria-controls="rv${i}" aria-label="Avaliação ${i + 1}"><span></span></button>`).join('');
+  const dots = [...$('rdots').children], slides = [...$('rslides').children];
+  let ri = 0;
+  const showRev = i => {
+    ri = (i + revs.length) % revs.length;
+    slides.forEach((s, k) => s.classList.toggle('on', k === ri));
+    dots.forEach((d, k) => { d.classList.remove('on'); d.classList.toggle('done', k < ri); d.setAttribute('aria-selected', k === ri); });
+    void dots[ri].offsetWidth; dots[ri].classList.add('on');
+  };
+  dots.forEach((d, k) => d.addEventListener('click', () => showRev(k)));
+  if (!reduce) dots.forEach(d => d.querySelector('span').addEventListener('animationend', () => showRev(ri + 1)));
+  showRev(0);
+
+  /* rolagem: cabeçalho, barquinho, um dia aqui, parallax */
+  const top = $('top'), trail = $('trail'), vboat = $('vboat'), fab = $('fab');
+  const day = $('um-dia'), track = $('track');
+  const wide = matchMedia('(min-width: 980px)');
+  const px = [...document.querySelectorAll('[data-px]')];
+  const setupDay = () => {
+    if (wide.matches && !reduce) {
+      day.classList.add('pin');
+      const travel = Math.max(0, track.scrollWidth - innerWidth + 60);
+      day.style.setProperty('--travel', travel + 'px');
+    } else { day.classList.remove('pin'); track.style.transform = ''; }
+  };
+  const onScroll = () => {
+    const y = scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? y / max : 0;
+    top.classList.toggle('on', y > 10);
+    trail.style.width = (p * 100) + '%';
+    vboat.style.left = (p * 100) + '%';
+    fab.classList.toggle('on', y > innerHeight * .7);
+    if (day.classList.contains('pin')) {
+      const r = day.getBoundingClientRect(), span = day.offsetHeight - innerHeight;
+      const t = Math.min(1, Math.max(0, -r.top / (span || 1)));
+      const travel = parseFloat(getComputedStyle(day).getPropertyValue('--travel')) || 0;
+      track.style.transform = `translateX(${-t * travel}px)`;
+    }
+    if (!reduce) px.forEach(el => { const r = el.getBoundingClientRect(); const c = r.top + r.height / 2 - innerHeight / 2; el.style.translate = `0 ${c * +el.dataset.px}px`; });
+  };
+  let ticking = false;
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { onScroll(); ticking = false; }); } }, { passive: true });
+  addEventListener('resize', () => { setupDay(); onScroll(); });
+  addEventListener('load', () => { setupDay(); onScroll(); });
+  setupDay(); onScroll();
+
+  /* vídeos */
+  const vd = $('vd'), vf = $('vdFrame');
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-yt]'); if (!a || !vd.showModal) return;
+    e.preventDefault();
+    vd.classList.toggle('short', a.dataset.v === 'short');
+    vf.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(a.dataset.yt)}?autoplay=1&rel=0&playsinline=1" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    vd.showModal();
+  });
+  $('vdClose').addEventListener('click', () => vd.close());
+  vd.addEventListener('click', e => { if (e.target === vd) vd.close(); });
+  vd.addEventListener('close', () => { vf.innerHTML = ''; });
+
+  /* pré-reserva */
+  const f = $('form'), cr = $('fCr');
+  const today = new Date(); today.setHours(0,0,0,0);
+  const iso = d => new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  $('fIn').min = iso(today); $('fOut').min = iso(today);
+  $('fIn').addEventListener('change', () => { if ($('fIn').value) { const n = new Date($('fIn').value + 'T00:00'); n.setDate(n.getDate() + 1); $('fOut').min = iso(n); } });
+  const syncAges = () => { $('agesBox').hidden = cr.value === '0'; };
+  cr.addEventListener('change', syncAges); syncAges();
+  document.addEventListener('click', e => { const a = e.target.closest('[data-room]'); if (a && a.dataset.room) { $('fQuarto').value = a.dataset.room; } });
+  const br = s => s.split('-').reverse().join('/');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const err = $('fErr'), out = $('fOutMsg'), link = $('fLink');
+    err.textContent = ''; out.classList.remove('on'); link.classList.remove('on');
+    const nome = $('fNome').value.trim(), di = $('fIn').value, ds = $('fOut').value, q = $('fQuarto').value;
+    if (!nome) return err.textContent = 'Escreva seu nome.', $('fNome').focus();
+    if (!di || !ds) return err.textContent = 'Escolha as datas de entrada e saída.', $(di ? 'fOut' : 'fIn').focus();
+    const a = new Date(di + 'T00:00'), b = new Date(ds + 'T00:00');
+    if (a < today) return err.textContent = 'A data de entrada já passou.', $('fIn').focus();
+    if (b <= a) return err.textContent = 'A saída precisa ser depois da entrada.', $('fOut').focus();
+    if (!q) return err.textContent = 'Escolha a acomodação.', $('fQuarto').focus();
+    const ad = +$('fAd').value, c = +cr.value, tot = ad + c;
+    if (q !== 'Chalé Guaiúba') {
+      const cap = { 'Suíte Dupla': 2, 'Suíte Tripla': 3, 'Suíte Quádrupla': 4 }[q];
+      if (tot > cap) return err.textContent = `${q} acomoda até ${cap} pessoas. Para ${tot}, escolha outra suíte ou o chalé.`, $('fQuarto').focus();
+    } else if (tot > 6) return err.textContent = 'O chalé acomoda até 6 pessoas.', $('fAd').focus();
+    const noites = Math.round((b - a) / 864e5);
+    let msg = `Olá! Vim pelo site e gostaria de uma pré-reserva.\n\nNome: ${nome}\nAcomodação: ${q}\nEntrada: ${br(di)}\nSaída: ${br(ds)} (${noites} ${noites === 1 ? 'diária' : 'diárias'})\nAdultos: ${ad}`;
+    if (c) msg += `\nCrianças: ${c}` + ($('fIdades').value.trim() ? ` (idades: ${$('fIdades').value.trim()})` : '');
+    if ($('fObs').value.trim()) msg += `\nObservação: ${$('fObs').value.trim()}`;
+    msg += '\n\nAguardo a confirmação de disponibilidade e valor. Obrigado!';
+    out.textContent = msg; out.classList.add('on');
+    link.href = 'https://wa.me/5511999871375?text=' + encodeURIComponent(msg);
+    link.classList.add('on'); link.focus();
+  });
+})();
+</script>
+</body>
+</html>
